@@ -1,0 +1,56 @@
+student = {
+    "Name": "Vidhya",
+    "Roll No": 101,
+    "Department": "Computer Science",
+    "Age": 19,
+    "Mark": 85
+}
+
+
+print("Student Details:")
+print(student)
+
+
+print("\nStudent Name:", student["Name"])
+
+
+student["City"] = "DPM"
+print("\nAfter Adding City:")
+print(student)
+
+
+student["Mark"] = 90
+print("\nAfter Updating Mark:")
+print(student)
+
+
+student.pop("Age")
+print("\nAfter Removing Age:")
+print(student)
+
+
+print("\nKeys:", student.keys())
+print("Values:", student.values())
+print("Items:", student.items())
+print("Length:", len(student))
+
+
+print("Is Name present?", "Name" in student)
+
+
+new_student = student.copy()
+print("\nCopied Dictionary:")
+print(new_student)
+
+
+new_student.clear()
+print("\nAfter Clearing:")
+print(new_student)
+
+
+
+
+
+
+
+
